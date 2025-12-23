@@ -1,0 +1,37 @@
+@import '@assets/scss';
+
+.drawer {
+    background-color: var(--body-color) !important;
+    z-index: 1000 !important;
+    width: 95vw !important;
+}
+
+.header {
+    // height: var(--header-height);
+    background-color: var(--body-color);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 1rem;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    color: var(--content-color);
+    gap: 0.8rem;
+    color: #48e1fc;
+}
+
+.close {
+    font-size: 5px;
+    cursor: pointer;
+    margin-left: -5px;
+}
+
+@media screen and (orientation: landscape) and (max-width: 820px) {
+    .close {
+        margin-left: 3px !important;
+    }
+}

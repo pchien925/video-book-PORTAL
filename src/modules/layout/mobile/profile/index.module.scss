@@ -1,0 +1,85 @@
+.container {
+    width: 100%;
+    background-color: var(--background-color);
+    padding-bottom: 5rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+    padding: 1.2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #f5f6fa;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    height: 50px;
+    overflow: hidden;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 60px;
+
+    .title {
+        display: flex;
+        align-items: center;
+        color: var(--content-color);
+        color: var(--text-color);
+        font-size: 20px;
+        font-weight: var(--font-bold);
+    }
+
+    .close {
+        font-size: 5px;
+        cursor: pointer;
+    }
+
+
+    .createAccount {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 32px;
+        text-align: center;
+        margin-right: 30px;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        color: var(--text-black);
+    }
+}
+
+.wrapper {
+    padding: 1.2rem;
+    padding-top: 70px;
+    box-sizing: border-box;
+    
+}
+
+.avatar {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    align-self: center;
+    margin-bottom: 3rem;
+    margin-right: 3rem;
+}
+
+.updateProfile {
+    height: 3.2rem;
+    border-radius: 12px;
+    background-color: var(--primary-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    &:disabled {
+        background-color: #c0c0c0;
+        cursor: not-allowed;
+        color: #666;
+    }
+}

@@ -1,0 +1,172 @@
+.book {
+    width: 10rem;
+    height: 13.75rem; 
+    background-color: #F1F1F1;
+    border: 1px solid #BCBCBC99;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: box-shadow 0.2s;
+    overflow: hidden;
+
+    &:hover {
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .thumbnail {
+        height: 140px; 
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .defaultAvatar {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 60%, #2c5364 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            overflow: hidden;
+
+            &::before {
+                content: "";
+                position: absolute;
+                width: 130%;
+                height: 130%;
+                background: radial-gradient(circle at center, rgba(0, 180, 255, 0.25), transparent 60%);
+                filter: blur(20px);
+                z-index: 0;
+            }
+
+            .defaultImg {
+                width: 48px;
+                height: 48px;
+                opacity: 0.95;
+                filter: drop-shadow(0 6px 12px rgba(0, 150, 255, 0.5));
+            }
+        }
+    }
+
+    .info {
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        flex: 1;
+
+        .tag {
+            padding: 4px 8px;
+            display: inline-block;
+            background-color: var(--tag-background, #e6d4ff);
+            color: var(--tag-color, #6b21a8);
+            border-radius: 4px;
+            font-size: 10px;
+            text-transform: uppercase;
+            align-self: flex-start;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+        }
+
+        .bookContent {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            .title {
+                font-size: 12px;
+                line-height: 1em;
+                height: 2em;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                color: var(--text-primary, #1a1a1a);
+            }
+
+            .author {
+                font-size: 12px;
+                line-height: 1em;
+                height: 1em;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                display: -webkit-box;
+                -webkit-line-clamp: 1;
+                -webkit-box-orient: vertical;
+                color: var(--text-secondary, #666666);
+            }
+        }
+    }
+
+    @media (max-width: 600px) {
+        width: 45vw;
+        height: 45vw;
+        .thumbnail {
+            height: 60%;
+        }
+        .info {
+            .tag {
+                font-size: 0.5em;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 100%;
+            }
+            .bookContent {
+                .title {
+                    font-size: 0.9em;
+                    height: 2em;
+                    -webkit-line-clamp: 2;
+                }
+                .author {
+                    font-size: 3vw;
+                    height: 1em;
+                    -webkit-line-clamp: 1;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 420px) {
+        width: 45vw;
+        height: 50vw;
+        .thumbnail {
+            height: 50%;
+        }
+        .info {
+            .tag {
+                font-size: 0.5em;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                max-width: 100%;
+            }
+            .bookContent {
+                .title {
+                    font-size: 0.9em;
+                    height: 2em;
+                    -webkit-line-clamp: 2;
+                }
+                .author {
+                    font-size: 3.5vw;
+                    height: 1em;
+                    -webkit-line-clamp: 1;
+                }
+            }
+        }
+    }
+}

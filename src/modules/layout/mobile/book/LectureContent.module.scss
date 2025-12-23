@@ -1,0 +1,166 @@
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--body-color);
+    color: var(--text-color);
+    margin-top: 10px;
+
+    .header {
+        width: 100%;
+        padding: 0px 12px; 
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 10px;
+
+        .inputSearch {
+            flex-grow: 1;
+            width: 100%;
+        
+            input {
+                width: 100%;
+                height: 40px;
+                border-radius: 8px;
+                font-size: 16px;
+                padding: 12px;
+            }
+        }
+
+        .action {
+            .syncIcon {
+                width: 16px;
+                height: 16px;
+            }
+
+            button {
+                border-radius: 8px;    
+                padding: 12px 14px;
+                background-color: white;            
+                border: 0.5px solid #d9d9d9;
+            }
+        }
+    }
+
+    .content {
+        width: 100%;
+        height: 70vh;
+        padding: 0 12px 12px 12px;
+        overflow-y: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+
+        .lectureWrapper {
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(49, 44, 44, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 12px;
+            
+            .lectureParent {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 14px;
+                font-weight: var(--font-bold);
+                background-color: #148AFA;
+                color: white;
+
+                .lectureTitle {
+                    font-size: 16px;
+                    font-weight: var(--font-bold);
+                }
+
+                .rotate {
+                    transform: rotate(90deg);
+                    transition: transform 0.2s ease;
+                }
+            }
+
+            .lectureChildren {
+                display: flex;
+                flex-direction: column;
+
+                .lectureChild {
+                    padding: 14px 14px 14px 16px;
+                    border-top: 0.5px solid var(--border-color);
+                    font-size: 16px;
+                    font-weight: var(--font-bold);
+                    display: flex;
+                    color: var(--text-color);
+                    justify-content: space-between;
+                    align-items: center;
+                    transition: background-color 0.3s ease, color 0.3s ease;
+                
+                    &.active {
+                        background-color: #DBEEFF;
+                    }
+                    .action {
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+
+                        .copyIcon {
+                            cursor: pointer;
+                            margin-left: 8px;
+                            width: 16px;
+                            height: 16px;
+                            color: var(--text-blue);
+                            vertical-align: middle;
+                        }
+
+                        .childArrowIcon {
+                            width: 12px;
+                            height: 12px;
+                            color: var(--text-color);
+                            vertical-align: middle;
+
+                            &.rotate {
+                                transform: rotate(90deg);
+                                transition: transform 0.2s ease;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .libraryContent {
+                display: flex;
+                flex-direction: column;
+                background-color: var(--container-color);
+
+                &.expanded {
+                    max-height: none;
+                    transition: max-height 0.5s ease, opacity 0.3s ease;
+                    opacity: 1;
+                }
+
+                &:not(.expanded) {
+                    max-height: 0;
+                    opacity: 0;
+                    overflow: hidden;
+                }
+
+                .contentItem {
+                    padding: 12px 18px;
+                    font-size: 15px;
+                    border-bottom: 0.5px solid var(--border-color);
+                    transition: background-color 0.3s ease, transform 0.2s ease;
+
+                    .contentItemTitle {
+                        font-weight: var(--font-bold);
+                        font-size: 16px;
+                    }
+
+                    .contentItemDescription {
+                        line-height: 1.5;
+                        font-size: 14px;
+                        margin-top: 6px;
+                    }
+                }
+            }
+        }
+    }
+}

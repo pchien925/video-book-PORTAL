@@ -1,0 +1,77 @@
+.wrapper {
+    height: 100%;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #38abf1;
+}
+.image-label {
+    font-family: Lexend;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 4px;
+}
+
+.btn {
+    width: 100%;
+}
+
+.btnUpdatePassword {
+    margin-top: 20px;
+}
+
+.cancelBtn {
+    border: 1px solid #ff4d4f;
+    background-color: #fff !important;
+    color: #ff4d4f !important;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+    padding: 1.2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #f5f6fa;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    height: 50px;
+    overflow: hidden;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 60px;
+
+    .title {
+        display: flex;
+        align-items: center;
+        color: var(--content-color);
+        color: var(--text-color);
+        font-size: 20px;
+        font-weight: var(--font-bold);
+    }
+
+    .close {
+        font-size: 5px;
+        cursor: pointer;
+    }
+
+
+    .createAccount {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 32px;
+        text-align: center;
+        margin-right: 30px;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        color: var(--text-black);
+    }
+}

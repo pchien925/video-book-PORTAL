@@ -1,0 +1,44 @@
+.container {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--body-color);
+    color: var(--text-color);
+    overflow: hidden;
+
+    .content {
+        width: 100%;
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+        .videoContent {
+            width: 100%;
+            padding-left: 20px;
+            
+            .videoPlayer {
+                width: 90%;
+            }
+        }
+
+        .videoInfo {
+            margin-top: 12px;
+            display: flex;
+            justify-content: space-between;
+            flex-direction: column;
+            padding: 0 12px;
+
+            .videoTitle {
+                font-size: 18px;
+                font-weight: var(--font-bold);
+                margin-bottom: 8px;
+            }
+            .videoDescription {
+                height: calc(90vh - 340px); 
+                border-top: 0.5px solid var(--border-color);
+                padding-top: 12px;
+                max-width: 100%;
+            }
+        }
+    }
+}
